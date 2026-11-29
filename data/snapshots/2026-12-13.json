@@ -1,0 +1,20 @@
+[
+  {
+    "capturedAt": "2026-11-29T14:40:50.855Z",
+    "targetDate": "2026-12-13",
+    "leadTimeDays": 14,
+    "highTempC": 1.5,
+    "sky": "overcast",
+    "precipMm": 0,
+    "source": "open-meteo"
+  },
+  {
+    "capturedAt": "2026-11-29T14:40:50.855Z",
+    "targetDate": "2026-12-13",
+    "leadTimeDays": 1,
+    "highTempC": 1.3,
+    "sky": "overcast",
+    "precipMm": 4.5,
+    "source": "historical-average"
+  }
+]
