@@ -25,5 +25,14 @@
     "sky": "snow",
     "precipMm": 1.2,
     "source": "open-meteo"
+  },
+  {
+    "capturedAt": "2026-12-03T05:47:00.926Z",
+    "targetDate": "2026-12-05",
+    "leadTimeDays": 2,
+    "highTempC": 1.2,
+    "sky": "snow",
+    "precipMm": 0.9,
+    "source": "open-meteo"
   }
 ]
