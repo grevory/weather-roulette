@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T17:20:56.889Z",
+  "updatedAt": "2026-12-09T19:33:18.918Z",
   "scores": [
     {
       "targetDate": "2026-06-03",
@@ -17200,6 +17200,81 @@
         "precipMm": 0
       },
       "skillScore": 0.8124999999999998
+    },
+    {
+      "targetDate": "2026-12-03",
+      "leadTimeDays": 14,
+      "source": "open-meteo",
+      "forecast": {
+        "highTempC": 11.6,
+        "sky": "overcast",
+        "tempErrorC": 9.2,
+        "skyCorrect": true,
+        "precipErrorMm": 0
+      },
+      "baseline": {
+        "highTempC": 1.3,
+        "sky": "overcast",
+        "tempErrorC": -1.0999999999999999,
+        "skyCorrect": true,
+        "precipErrorMm": 4.5
+      },
+      "observation": {
+        "highTempC": 2.4,
+        "sky": "overcast",
+        "precipMm": 0
+      },
+      "skillScore": -7.363636363636363
+    },
+    {
+      "targetDate": "2026-12-03",
+      "leadTimeDays": 7,
+      "source": "open-meteo",
+      "forecast": {
+        "highTempC": 0,
+        "sky": "overcast",
+        "tempErrorC": -2.4,
+        "skyCorrect": true,
+        "precipErrorMm": 0
+      },
+      "baseline": {
+        "highTempC": 1.3,
+        "sky": "overcast",
+        "tempErrorC": -1.0999999999999999,
+        "skyCorrect": true,
+        "precipErrorMm": 4.5
+      },
+      "observation": {
+        "highTempC": 2.4,
+        "sky": "overcast",
+        "precipMm": 0
+      },
+      "skillScore": -1.181818181818182
+    },
+    {
+      "targetDate": "2026-12-03",
+      "leadTimeDays": 2,
+      "source": "open-meteo",
+      "forecast": {
+        "highTempC": 2,
+        "sky": "overcast",
+        "tempErrorC": -0.3999999999999999,
+        "skyCorrect": true,
+        "precipErrorMm": 0
+      },
+      "baseline": {
+        "highTempC": 1.3,
+        "sky": "overcast",
+        "tempErrorC": -1.0999999999999999,
+        "skyCorrect": true,
+        "precipErrorMm": 4.5
+      },
+      "observation": {
+        "highTempC": 2.4,
+        "sky": "overcast",
+        "precipMm": 0
+      },
+      "skillScore": 0.6363636363636365
     }
   ]
 }
