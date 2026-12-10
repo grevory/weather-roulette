@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T19:33:18.918Z",
+  "updatedAt": "2026-12-10T21:32:17.964Z",
   "scores": [
     {
       "targetDate": "2026-06-03",
@@ -17275,6 +17275,81 @@
         "precipMm": 0
       },
       "skillScore": 0.6363636363636365
+    },
+    {
+      "targetDate": "2026-12-04",
+      "leadTimeDays": 14,
+      "source": "open-meteo",
+      "forecast": {
+        "highTempC": 1.8,
+        "sky": "snow",
+        "tempErrorC": -4.2,
+        "skyCorrect": true,
+        "precipErrorMm": -13.3
+      },
+      "baseline": {
+        "highTempC": 1.3,
+        "sky": "overcast",
+        "tempErrorC": -4.7,
+        "skyCorrect": false,
+        "precipErrorMm": -9.8
+      },
+      "observation": {
+        "highTempC": 6,
+        "sky": "snow",
+        "precipMm": 14.3
+      },
+      "skillScore": 0.1063829787234043
+    },
+    {
+      "targetDate": "2026-12-04",
+      "leadTimeDays": 7,
+      "source": "open-meteo",
+      "forecast": {
+        "highTempC": 3.1,
+        "sky": "rain",
+        "tempErrorC": -2.9,
+        "skyCorrect": false,
+        "precipErrorMm": -13.3
+      },
+      "baseline": {
+        "highTempC": 1.3,
+        "sky": "overcast",
+        "tempErrorC": -4.7,
+        "skyCorrect": false,
+        "precipErrorMm": -9.8
+      },
+      "observation": {
+        "highTempC": 6,
+        "sky": "snow",
+        "precipMm": 14.3
+      },
+      "skillScore": 0.3829787234042553
+    },
+    {
+      "targetDate": "2026-12-04",
+      "leadTimeDays": 1,
+      "source": "open-meteo",
+      "forecast": {
+        "highTempC": 6.2,
+        "sky": "snow",
+        "tempErrorC": 0.20000000000000018,
+        "skyCorrect": true,
+        "precipErrorMm": -5.300000000000001
+      },
+      "baseline": {
+        "highTempC": 1.3,
+        "sky": "overcast",
+        "tempErrorC": -4.7,
+        "skyCorrect": false,
+        "precipErrorMm": -9.8
+      },
+      "observation": {
+        "highTempC": 6,
+        "sky": "snow",
+        "precipMm": 14.3
+      },
+      "skillScore": 0.9574468085106382
     }
   ]
 }
