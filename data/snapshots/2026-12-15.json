@@ -25,5 +25,14 @@
     "sky": "rain",
     "precipMm": 4.8,
     "source": "open-meteo"
+  },
+  {
+    "capturedAt": "2026-12-13T20:31:19.211Z",
+    "targetDate": "2026-12-15",
+    "leadTimeDays": 2,
+    "highTempC": 9.4,
+    "sky": "rain",
+    "precipMm": 2.6,
+    "source": "open-meteo"
   }
 ]
