@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T20:31:20.207Z",
+  "updatedAt": "2026-12-14T23:43:55.064Z",
   "scores": [
     {
       "targetDate": "2026-06-03",
@@ -17650,6 +17650,81 @@
         "precipMm": 0.6
       },
       "skillScore": 0.8125
+    },
+    {
+      "targetDate": "2026-12-08",
+      "leadTimeDays": 7,
+      "source": "open-meteo",
+      "forecast": {
+        "highTempC": 4.2,
+        "sky": "snow",
+        "tempErrorC": 0.10000000000000053,
+        "skyCorrect": false,
+        "precipErrorMm": 6.500000000000001
+      },
+      "baseline": {
+        "highTempC": 1.3,
+        "sky": "overcast",
+        "tempErrorC": -2.8,
+        "skyCorrect": false,
+        "precipErrorMm": 2.2
+      },
+      "observation": {
+        "highTempC": 4.1,
+        "sky": "rain",
+        "precipMm": 2.3
+      },
+      "skillScore": 0.9642857142857141
+    },
+    {
+      "targetDate": "2026-12-08",
+      "leadTimeDays": 2,
+      "source": "open-meteo",
+      "forecast": {
+        "highTempC": 4.2,
+        "sky": "rain",
+        "tempErrorC": 0.10000000000000053,
+        "skyCorrect": true,
+        "precipErrorMm": 0
+      },
+      "baseline": {
+        "highTempC": 1.3,
+        "sky": "overcast",
+        "tempErrorC": -2.8,
+        "skyCorrect": false,
+        "precipErrorMm": 2.2
+      },
+      "observation": {
+        "highTempC": 4.1,
+        "sky": "rain",
+        "precipMm": 2.3
+      },
+      "skillScore": 0.9642857142857141
+    },
+    {
+      "targetDate": "2026-12-08",
+      "leadTimeDays": 1,
+      "source": "open-meteo",
+      "forecast": {
+        "highTempC": 4.6,
+        "sky": "rain",
+        "tempErrorC": 0.5,
+        "skyCorrect": true,
+        "precipErrorMm": -0.3999999999999999
+      },
+      "baseline": {
+        "highTempC": 1.3,
+        "sky": "overcast",
+        "tempErrorC": -2.8,
+        "skyCorrect": false,
+        "precipErrorMm": 2.2
+      },
+      "observation": {
+        "highTempC": 4.1,
+        "sky": "rain",
+        "precipMm": 2.3
+      },
+      "skillScore": 0.8214285714285714
     }
   ]
 }
