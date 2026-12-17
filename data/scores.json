@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T16:25:46.748Z",
+  "updatedAt": "2026-12-17T12:00:25.495Z",
   "scores": [
     {
       "targetDate": "2026-06-03",
@@ -17900,6 +17900,106 @@
         "precipMm": 1.2
       },
       "skillScore": null
+    },
+    {
+      "targetDate": "2026-12-11",
+      "leadTimeDays": 14,
+      "source": "open-meteo",
+      "forecast": {
+        "highTempC": 7.4,
+        "sky": "snow",
+        "tempErrorC": 4.9,
+        "skyCorrect": true,
+        "precipErrorMm": -14
+      },
+      "baseline": {
+        "highTempC": 1.3,
+        "sky": "overcast",
+        "tempErrorC": -1.2,
+        "skyCorrect": false,
+        "precipErrorMm": -15.3
+      },
+      "observation": {
+        "highTempC": 2.5,
+        "sky": "snow",
+        "precipMm": 19.8
+      },
+      "skillScore": -3.083333333333334
+    },
+    {
+      "targetDate": "2026-12-11",
+      "leadTimeDays": 7,
+      "source": "open-meteo",
+      "forecast": {
+        "highTempC": 0.5,
+        "sky": "overcast",
+        "tempErrorC": -2,
+        "skyCorrect": false,
+        "precipErrorMm": -19.8
+      },
+      "baseline": {
+        "highTempC": 1.3,
+        "sky": "overcast",
+        "tempErrorC": -1.2,
+        "skyCorrect": false,
+        "precipErrorMm": -15.3
+      },
+      "observation": {
+        "highTempC": 2.5,
+        "sky": "snow",
+        "precipMm": 19.8
+      },
+      "skillScore": -0.6666666666666667
+    },
+    {
+      "targetDate": "2026-12-11",
+      "leadTimeDays": 2,
+      "source": "open-meteo",
+      "forecast": {
+        "highTempC": 1.8,
+        "sky": "snow",
+        "tempErrorC": -0.7,
+        "skyCorrect": true,
+        "precipErrorMm": -2
+      },
+      "baseline": {
+        "highTempC": 1.3,
+        "sky": "overcast",
+        "tempErrorC": -1.2,
+        "skyCorrect": false,
+        "precipErrorMm": -15.3
+      },
+      "observation": {
+        "highTempC": 2.5,
+        "sky": "snow",
+        "precipMm": 19.8
+      },
+      "skillScore": 0.41666666666666663
+    },
+    {
+      "targetDate": "2026-12-11",
+      "leadTimeDays": 1,
+      "source": "open-meteo",
+      "forecast": {
+        "highTempC": 2.6,
+        "sky": "rain",
+        "tempErrorC": 0.10000000000000009,
+        "skyCorrect": false,
+        "precipErrorMm": 12.400000000000002
+      },
+      "baseline": {
+        "highTempC": 1.3,
+        "sky": "overcast",
+        "tempErrorC": -1.2,
+        "skyCorrect": false,
+        "precipErrorMm": -15.3
+      },
+      "observation": {
+        "highTempC": 2.5,
+        "sky": "snow",
+        "precipMm": 19.8
+      },
+      "skillScore": 0.9166666666666666
     }
   ]
 }
