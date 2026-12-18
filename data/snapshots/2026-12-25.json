@@ -16,5 +16,14 @@
     "sky": "overcast",
     "precipMm": 4.5,
     "source": "historical-average"
+  },
+  {
+    "capturedAt": "2026-12-18T11:42:50.381Z",
+    "targetDate": "2026-12-25",
+    "leadTimeDays": 7,
+    "highTempC": 9.3,
+    "sky": "rain",
+    "precipMm": 25.2,
+    "source": "open-meteo"
   }
 ]
