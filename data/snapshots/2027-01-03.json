@@ -25,5 +25,14 @@
     "sky": "clear",
     "precipMm": 0,
     "source": "open-meteo"
+  },
+  {
+    "capturedAt": "2027-01-01T14:04:34.801Z",
+    "targetDate": "2027-01-03",
+    "leadTimeDays": 2,
+    "highTempC": 2.2,
+    "sky": "rain",
+    "precipMm": 0.2,
+    "source": "open-meteo"
   }
 ]
