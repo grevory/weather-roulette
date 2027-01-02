@@ -34,5 +34,14 @@
     "sky": "rain",
     "precipMm": 0.2,
     "source": "open-meteo"
+  },
+  {
+    "capturedAt": "2027-01-02T12:44:30.074Z",
+    "targetDate": "2027-01-03",
+    "leadTimeDays": 1,
+    "highTempC": 1.1,
+    "sky": "snow",
+    "precipMm": 2.4,
+    "source": "open-meteo"
   }
 ]
